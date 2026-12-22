@@ -95,3 +95,24 @@ footer {
     text-align: center;
     margin-top: 115px;
 }
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    main {
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .hum {
+        display: flex;
+        flex-wrap: wrap;;
+        justify-content: center;
+        gap: 20px;
+    }
+}
